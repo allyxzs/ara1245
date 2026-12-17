@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="ARA 1245 Supplier Manager logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c7d2e0"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="48" fill="#060b14"/>
+  <!-- folder tab -->
+  <path d="M42 66 v-14 a10 10 0 0 1 10-10 h52 l14 16 h80 a10 10 0 0 1 10 10 v8 z" fill="rgba(56,189,248,.35)" stroke="url(#g)" stroke-width="5"/>
+  <!-- wallet body -->
+  <rect x="34" y="66" width="172" height="118" rx="20" fill="rgba(24,40,62,.85)" stroke="url(#g)" stroke-width="5"/>
+  <!-- card slots -->
+  <line x1="54" y1="98" x2="150" y2="98" stroke="#27405f" stroke-width="6" stroke-linecap="round"/>
+  <line x1="54" y1="124" x2="128" y2="124" stroke="#27405f" stroke-width="6" stroke-linecap="round"/>
+  <line x1="54" y1="150" x2="140" y2="150" stroke="#27405f" stroke-width="6" stroke-linecap="round"/>
+  <!-- clasp -->
+  <rect x="156" y="108" width="50" height="36" rx="10" fill="#0a1626" stroke="#38bdf8" stroke-width="5"/>
+  <circle cx="172" cy="126" r="7" fill="#38bdf8"/>
+</svg>
